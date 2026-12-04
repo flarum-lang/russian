@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+2.0.87 (XXXX-XX-XX)
+-------------------
+
+**General changes**:
+
+* Updated validation translations (2 added).
+
+
+All changes: [2.0.86...2.0.87](https://github.com/flarum-lang/russian/compare/2.0.86...2.0.87).
+
+
 2.0.86 (2026-11-24)
 -------------------
 
