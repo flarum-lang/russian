@@ -53,6 +53,8 @@ validation:
   exists: 'Выбранное значение для :attribute некорректно.'
   extensions: ':attribute должно иметь одно из следующих расширений: :values.'
   file: ':attribute должно быть файлом.'
+  file_too_large: ':attribute слишком большой.'
+  file_upload_failed: ':attribute не удалось загрузить.'
   filled: ':attribute обязательно к заполнению.'
   gt:
     array: ':attribute должно содержать больше :value элементов.'
