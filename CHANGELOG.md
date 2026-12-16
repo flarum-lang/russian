@@ -2,6 +2,18 @@ CHANGELOG
 =========
 
 
+2.0.88 (2026-12-16)
+-------------------
+
+**Added support for new extensions**:
+
+* [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (100% complete)
+* [`ianm/oauth-amazon`](https://github.com/imorland/flarum-ext-oauth-amazon) (100% complete)
+
+
+All changes: [2.0.87...2.0.88](https://github.com/flarum-lang/russian/compare/2.0.87...2.0.88).
+
+
 2.0.87 (2026-12-04)
 -------------------
 
