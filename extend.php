@@ -1,12 +1,12 @@
 <?php
 
 /*
- * This file is part of the Russian language pack for Flarum.
+ * This file is part of flarum-lang/russian.
  *
  * For detailed copyright and license information, please view the
  * LICENSE file that was distributed with this source code.
  */
 
 return [
-  new Flarum\Extend\LanguagePack(),
+	new Flarum\Extend\LanguagePack(),
 ];
