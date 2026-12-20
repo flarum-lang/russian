@@ -2,6 +2,19 @@ CHANGELOG
 =========
 
 
+1.59.81 (XXXX-XX-XX)
+--------------------
+
+**Added support for new extensions**:
+
+* [`kbexit/badge-labels`](https://linkrobins.com/Karl/flarum-badge-labels.git) (100% complete)
+* [`kbexit/birdseye`](https://linkrobins.com/Karl/flarum-birdseye.git) (97% complete)
+* [`kbexit/discussion-banners`](https://linkrobins.com/Karl/flarum-discussion-banners.git) (100% complete)
+
+
+All changes: [1.59.80...1.59.81](https://github.com/flarum-lang/russian/compare/1.59.80...1.59.81).
+
+
 1.59.80 (2026-11-15)
 --------------------
 
