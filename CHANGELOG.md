@@ -2,6 +2,30 @@ CHANGELOG
 =========
 
 
+2.0.89 (2026-12-21)
+-------------------
+
+**Added support for new extensions**:
+
+* [`kbexit/badge-labels`](https://linkrobins.com/Karl/flarum-badge-labels.git) (87% complete)
+* [`kbexit/birdseye`](https://linkrobins.com/Karl/flarum-birdseye.git) (54% complete)
+* [`kbexit/clipboard`](https://linkrobins.com/Karl/flarum-clipboard.git) (94% complete)
+* [`kbexit/countdown-widget`](https://linkrobins.com/Karl/flarum-countdown-widget.git) (72% complete)
+* [`kbexit/discussion-banners`](https://linkrobins.com/Karl/flarum-discussion-banners.git) (83% complete)
+* [`kbexit/font-sizer`](https://linkrobins.com/Karl/flarum-font-sizer.git) (100% complete)
+* [`kbexit/html-widget`](https://linkrobins.com/Karl/flarum-html-widget.git) (64% complete)
+* [`kbexit/markdown-widget`](https://linkrobins.com/Karl/flarum-markdown-widget.git) (75% complete)
+* [`kbexit/op`](https://linkrobins.com/Karl/flarum-op.git) (100% complete)
+* [`kbexit/referral`](https://linkrobins.com/Karl/flarum-referral.git) (77% complete)
+* [`kbexit/shoutbox`](https://linkrobins.com/Karl/flarum-shoutbox.git) (71% complete)
+* [`kbexit/support`](https://linkrobins.com/Karl/flarum-support.git) (7% complete)
+* [`kbexit/warble`](https://linkrobins.com/Karl/flarum-warble.git) (100% complete)
+* [`kbexit/wiki`](https://linkrobins.com/Karl/flarum-wiki.git) (75% complete)
+
+
+All changes: [2.0.88...2.0.89](https://github.com/flarum-lang/russian/compare/2.0.88...2.0.89).
+
+
 2.0.88 (2026-12-16)
 -------------------
 
